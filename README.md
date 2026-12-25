@@ -1,6 +1,6 @@
 ### Hi, I'm Bhaskar
 
-AI leader based in London. I build LLM systems and measure them properly: retrieval, fine-tuning small models, and getting them into production. I publish the code, the data and the numbers, including the results that went against me.
+AI leader based in London. I lead teams that take LLM systems from prototype to production, and I have put many of them into production. Alongside that I run open experiments on retrieval, fine-tuning and deployment, and publish the code, the data and the numbers, including the results that went against me.
 
 #### Recent work
 
