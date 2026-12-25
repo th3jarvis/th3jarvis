@@ -1,6 +1,6 @@
 ### Hi, I'm Bhaskar
 
-AI engineer in London. I build LLM systems and measure them properly: retrieval, fine-tuning small models, and getting them into production. I publish the code, the data and the numbers, including the results that went against me.
+AI leader based in London. I build LLM systems and measure them properly: retrieval, fine-tuning small models, and getting them into production. I publish the code, the data and the numbers, including the results that went against me.
 
 #### Recent work
 
