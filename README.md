@@ -33,7 +33,7 @@ All three are in Data Science Collective on Medium.
 | [mlx-finance-lora](https://github.com/th3jarvis/mlx-finance-lora) | How much does LoRA on a Mac help nine small models on finance Q&amp;A? | Perplexity 7.2% to 86.6% lower, three seeds each |
 | [rag-bake-off](https://github.com/th3jarvis/rag-bake-off) | Does vectorless PageIndex beat tuned vector RAG on 10-Ks? | 51/54 against 50/54, at about 70 times the cost |
 | [rag-vs-finetune](https://github.com/th3jarvis/rag-vs-finetune) | Knowledge in the prompt or in the weights? | Qwen2.5-7B: 65% with RAG, 24% fine-tuned, 6% closed-book |
-| [learn-grounding-eval](https://github.com/th3jarvis/learn-grounding-eval) | Does grounding in Microsoft Learn fix answers about Azure? | 30% correct from memory, 98% grounded |
+| [learn-grounding-eval](https://github.com/th3jarvis/learn-grounding-eval) | Does grounding in Microsoft Learn fix answers about Azure? | gpt-6-luna: 54% correct from memory, 100% grounded |
 
 #### Now
 
